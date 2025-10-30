@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Churrascaria Brasa & Corte</title>
+  <meta name="description" content="Churrascaria Brasa & Corte — cortes nobres, ambiente tradicional e sabor de verdade." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥩</text></svg>">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">
+        <span class="logo-mark">🥩</span>
+        <span class="logo-text">Brasa & Corte</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">Sobre</a>
+        <a href="#menu">Cardápio</a>
+        <a href="#gallery">Galeria</a>
+        <a href="#contact">Contato</a>
+        <a class="btn-reserve" href="#reserve">Reservar</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>O sabor da tradição em cada corte.</h1>
+        <p>Churrascaria tradicional com cortes nobres, fogo de lenha e atendimento que faz você voltar.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#menu">Ver Cardápio</a>
+          <a class="btn outline" id="ctaReserve" href="#reserve">Reservar Mesa</a>
+          <a class="btn whatsapp" href="https://wa.me/5511999999999?text=Olá%20Brasa%20%26%20Corte!%20Quero%20reservar%20uma%20mesa." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container grid about-grid">
+        <div class="about-text">
+          <h2>Sobre nós</h2>
+          <p>Com décadas mantendo a chama acesa, a Brasa & Corte honra a arte do churrasco: cortes selecionados, tempero na medida e fogo de lenha. Ambiente rústico-premium ideal para encontros familiares e celebrações empresariais.</p>
+          <ul class="features">
+            <li>Fogo de lenha & cortes nobres</li>
+            <li>Atendimento premium</li>
+            <li>Opções para eventos e reservas corporativas</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1d8efee0ec3adf635c5f8fa1b7d3bd1d" alt="Churrasco tradicional">
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section menu">
+      <div class="container">
+        <h2>Cardápio</h2>
+        <p class="muted">Seleção dos nossos cortes e acompanhamentos — qualidade que fala por si.</p>
+
+        <div class="menu-grid">
+          <!-- Card example -->
+          <article class="menu-card">
+            <h3>Picanha</h3>
+            <p class="price">R$ 89,90</p>
+            <p class="desc">Corte nobre, preparada na brasa, ponto a escolher.</p>
+          </article>
+
+          <article class="menu-card">
+            <h3>Costela</h3>
+            <p class="price">R$ 79,90</p>
+            <p class="desc">Assada por horas até ficar suculenta e macia.</p>
+          </article>
+
+          <article class="menu-card">
+            <h3>Fraldinha</h3>
+            <p class="price">R$ 59,90</p>
+            <p class="desc">Sabor intenso, excelente em grelha direta.</p>
+          </article>
+
+          <article class="menu-card">
+            <h3>Rodízio Executivo</h3>
+            <p class="price">R$ 69,90</p>
+            <p class="desc">Variedade de cortes e acompanhamentos — das 18h às 22h.</p>
+          </article>
+
+          <article class="menu-card">
+            <h3>Farofa Especial</h3>
+            <p class="price">R$ 9,90</p>
+            <p class="desc">Farofa temperada na manteiga e cebola.</p>
+          </article>
+
+          <article class="menu-card">
+            <h3>Caipirinha</h3>
+            <p class="price">R$ 19,90</p>
+            <p class="desc">Classica, limão tahiti e cachaça premium.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2>Galeria</h2>
+        <div class="gallery-grid" id="galleryGrid">
+          <img src="https://st2.depositphotos.com/1194063/10802/i/450/depositphotos_108022180-stock-photo-beef-steaks-on-the-grill.jpg" alt="carne assando" loading="lazy">
+          <img src="https://mocellinchurrascaria.com.br/wp-content/uploads/2022/09/fotos-ambiente-sa-gourmet-3.jpg" alt="ambiente churrascaria" loading="lazy">
+          <img src="https://t4.ftcdn.net/jpg/15/90/02/21/360_F_1590022136_W0ZexnmcdADRI3feAUIb2Lz9ntrZmZDk.jpg" alt="prato servido" loading="lazy">
+          <img src="https://media-cdn.tripadvisor.com/media/photo-i/14/27/1c/9f/salao-churrascaria.jpg" alt="salão" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contato</h2>
+          <p class="muted">Faça sua reserva, pergunte sobre eventos ou encomendas.</p>
+
+          <ul class="contact-list">
+            <li><strong>Endereço:</strong> Rua do Churrasco, 123 — Centro</li>
+            <li><strong>Horário:</strong> Ter–Dom: 17:00 – 23:00</li>
+            <li><strong>Telefone:</strong> (11) 99999-9999</li>
+            <li><strong>Email:</strong> contato@brasacorte.com.br</li>
+          </ul>
+
+          <div class="map-placeholder">
+            <!-- Se quiser integrar Google Maps, substitua por iframe -->
+            <p>Mapa (integração com Google Maps opcional)</p>
+          </div>
+
+          <a class="btn whatsapp" href="https://wa.me/5511999999999?text=Olá%20gostaria%20de%20uma%20reserva" target="_blank" rel="noopener">Abrir WhatsApp</a>
+        </div>
+
+        <div>
+          <h3>Reservar mesa</h3>
+          <form id="reserveForm" class="form">
+            <label>
+              Nome
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              Telefone / WhatsApp
+              <input type="tel" name="phone" required>
+            </label>
+            <label>
+              Data e Hora
+              <input type="datetime-local" name="datetime" required>
+            </label>
+            <label>
+              Pessoas
+              <input type="number" name="people" min="1" value="2" required>
+            </label>
+            <label>
+              Observações
+              <textarea name="notes" rows="3"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <!-- O formposta aqui demonstra envio. Substitua ação por backend real quando disponível -->
+              <button type="submit" class="btn primary">Solicitar Reserva</button>
+              <button type="button" id="reserveViaWhats" class="btn outline">Reservar via WhatsApp</button>
+            </div>
+            <p class="muted small">* Recebemos a solicitação. Confirmamos por telefone/WhatsApp.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Brasa & Corte — Todos os direitos reservados.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightboxClose" class="lightbox-close" aria-label="Fechar">✕</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
